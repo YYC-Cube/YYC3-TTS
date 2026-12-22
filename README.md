@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-70%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 韩语语音聊天室 UI 原型（TTS 概念界面）：聊天房间列表、8 位 SVG 手绘角色、消息流、语音条与房主工具栏，纯前端演示数据。基于 React 19 + Vite 8 + Tailwind CSS 4，单文件纯 SVG 绘制。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
