@@ -1,0 +1,133 @@
+# 음성 채팅룸 UI — YYC3-TTS
+
+![YYC³ Family Banner](public/yyc3-family.png)
+
+> **_YYC³_**（YanYuCloudCube™ · 注册商标）
+> _言启象限 | 语枢未来_
+> **_Words Initiate Quadrants, Language Serves as Core for Future_**
+> _万象归元于云枢 | 深栈智启新纪元_
+> **_All things converge in cloud pivot; Deep stacks ignite a new era of intelligence_**
+
+**中文** | [English](#english)
+
+[![CI](https://github.com/YYC-Cube/YYC3-TTS/actions/workflows/ci.yml/badge.svg)](https://github.com/YYC-Cube/YYC3-TTS/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.0.0-green.svg)](package.json)
+[![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Tested with Vitest](https://img.shields.io/badge/tested_with-Vitest_5-729b1b?logo=vitest&logoColor=white)](tests/smoke.test.ts)
+[![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
+[![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
+[![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+
+韩语语音聊天室 UI 原型（TTS 概念界面）：聊天房间列表、8 位 SVG 手绘角色、消息流、语音条与房主工具栏，纯前端演示数据。基于 React 19 + Vite 8 + Tailwind CSS 4，单文件纯 SVG 绘制。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
+
+## 特性
+
+- **聊天房间浏览**（`src/App.tsx`，190 行）：房间卡片（分类/年龄分级/人数）、8 个分类标签（수다 떨기/토론/게임 等）。
+- **8 位 SVG 角色**：`people` 数据 + `Avatar` 纯 SVG 手绘（发色/肤色/造型 look 变体）。
+- **消息流**：种子消息 + `Intl.DateTimeFormat("ko-KR")` 韩语时间格式。
+- **语音 UI 概念**：mic/mute 图标、说话工具栏与房间管理 Dialog。
+- **纯代码绘制**：40+ 图标 path 常量、Chip/Button/Tool 组件体系，零第三方 UI 库。
+
+## 快速开始
+
+```bash
+pnpm install
+pnpm run dev
+pnpm exec tsc --noEmit
+pnpm run test
+pnpm run build
+```
+
+## 架构
+
+```mermaid
+flowchart LR
+    A["index.html → src/main.tsx 入口"] --> B["App 房间/消息状态"]
+    B --> C["房间卡片列表 + 分类筛选"]
+    B --> D["Avatar SVG 角色（8 人）"]
+    B --> E["消息流 + 韩语时间格式"]
+    B --> F["Dialog 房主工具栏"]
+```
+
+| 模块 | 职责 |
+| --- | --- |
+| `index.html` | 挂载点（`#root`） |
+| `src/main.tsx` | React 应用入口 |
+| `src/App.tsx` | 全部 UI（单文件 190 行：数据 + SVG 组件 + 房间/消息逻辑） |
+| `tests/smoke.test.ts` | 基线冒烟测试（挂载点与包名校验） |
+
+## 安全与隐私
+
+- 纯浏览器 UI 原型：无账号、无上传、无追踪与遥测，使用内置演示数据。
+- 无真实语音通话、TTS 合成与用户数据收集。
+
+## 文档
+
+| 文档 | 说明 |
+| --- | --- |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | 贡献指南 |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | 社区行为准则 |
+| [SECURITY.md](SECURITY.md) | 安全政策 |
+| [docs/logs](docs/logs) | 会话日志 |
+
+## 许可证
+
+MIT — 见 [LICENSE](LICENSE)。
+
+---
+
+## English
+
+A Korean voice-chat room UI prototype (TTS concept interface): room browsing, 8 SVG-drawn characters, message stream, voice bar and host toolbar, with seeded demo data. Built with React 19, Vite 8 and Tailwind CSS 4 in a single code-drawn file. Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
+
+### Features
+
+- **Room browsing** (`src/App.tsx`, 190 lines): room cards (category / age rating / participant count) and 8 category tags.
+- **8 SVG characters**: `people` data + `Avatar` pure-SVG drawing (hair/skin/look variants).
+- **Message stream**: seeded messages with `Intl.DateTimeFormat("ko-KR")` Korean time formatting.
+- **Voice UI concept**: mic/mute icons, speaking toolbar and a host-management Dialog.
+- **Code-drawn visuals**: 40+ icon path constants, Chip/Button/Tool component system, zero third-party UI kits.
+
+### Quick Start
+
+```bash
+pnpm install
+pnpm run dev
+pnpm exec tsc --noEmit
+pnpm run test
+pnpm run build
+```
+
+### Architecture
+
+```mermaid
+flowchart LR
+    A["index.html → src/main.tsx entry"] --> B["App room/message state"]
+    B --> C["Room cards + category filter"]
+    B --> D["Avatar SVG characters (8)"]
+    B --> E["Message stream + ko-KR time"]
+    B --> F["Dialog host toolbar"]
+```
+
+### Security / Privacy
+
+- Pure browser UI prototype: no accounts, no uploads, no tracking or telemetry — seeded demo data only.
+- No real voice calls, TTS synthesis or user data collection.
+
+### License
+
+MIT — see [LICENSE](LICENSE).
+
+---
+
+<p align="center">
+  <b>YYC³</b>（YanYuCloudCube™ · 注册商标）<br>
+  言启象限 | 语枢未来<br>
+  <i>Words Initiate Quadrants, Language Serves as Core for Future</i><br>
+  万象归元于云枢 | 深栈智启新纪元<br>
+  <i>All things converge in cloud pivot; Deep stacks ignite a new era of intelligence</i><br>
+  <sub>© 2026 YanYuCloudCube™（YYC³）· <a href="mailto:admin@0379.email">admin@0379.email</a></sub>
+</p>
