@@ -24,6 +24,21 @@
 
 韩语语音聊天室 UI 原型（TTS 概念界面）：聊天房间列表、8 位 SVG 手绘角色、消息流、语音条与房主工具栏，纯前端演示数据。基于 React 19 + Vite 8 + Tailwind CSS 4，单文件纯 SVG 绘制。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
+## 🌍 设计语言 · Design Language
+
+**双语全局全维度覆盖 / Bilingual global coverage in all dimensions**
+
+- 当前语种 / Current language：**中文 / Chinese**（默认显示 / default display）
+- 副语种 / Secondary language：English
+- 可安装 YYC³ 自研语言包 / Installable YYC³ self-developed i18n package：
+
+```bash
+npm i @yyc3/i18n-core
+```
+
+> `@yyc3/i18n-core` 是 YYC³（YanYuCloudCube）智能应用链中的国际化基础设施层，为整个生态提供多语言、AI 翻译、MCP 协议集成能力——YYC³ 生态「五高五标五化五维」核心理念在国际化领域的具体落地。
+> `@yyc3/i18n-core` is the i18n infrastructure layer of the YYC³ (YanYuCloudCube) intelligent application chain, providing multilingual support, AI translation and MCP protocol integration — a concrete implementation of the YYC³ "Five-High, Five-Standard, Five-Transformation, Five-Dimension" philosophy.
+
 ## 特性
 
 - **聊天房间浏览**（`src/App.tsx`，190 行）：房间卡片（分类/年龄分级/人数）、8 个分类标签（수다 떨기/토론/게임 等）。
