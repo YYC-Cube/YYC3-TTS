@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-tts", "ai-family", "coverage-gated", "speech-synthesis", "text-to-speech", "tts", "typescript", "web-speech-api", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
